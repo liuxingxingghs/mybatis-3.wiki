@@ -1,2 +1,2 @@
 ### 源码导航
-SqlSessionFactoryBuilder->XMLConfigBuilder->DefaultSqlSessionFactory->SimpleExecutor->DefaultSqlSession->BaseExecutor->BoundSql->CacheKey->RoutingStatementHandler->PreparedStatementHandler->DefaultParameterHandler->DefaultResultSetHandler->JDBCConnection->JDBCStatementHandler->JDBCPreparedStatement
+SqlSessionFactoryBuilder->XMLConfigBuilder->Configuation->DefaultSqlSessionFactory->SimpleExecutor->DefaultSqlSession->MapperProxyFactory->MapperProxy->MapperMethodInvoker->BaseExecutor->BoundSql->CacheKey->RoutingStatementHandler->PreparedStatementHandler->DefaultParameterHandler->DefaultResultSetHandler->JDBCConnection->JDBCStatementHandler->JDBCPreparedStatement
